@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS AI",
+  "description": "NEXUS AI 2.0 - Beyond Answers. Beyond Imagination. Next-Gen AI Assistant for Chat, Vision, Voice, Tools, and Notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
